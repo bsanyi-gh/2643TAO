@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="2643TAO" info="Bevallás a kisvállalati adó hatálya alól kikerült, 2026-ban a társasági adó alanyává vált adózó társaságiadó-előlegéről" mainDocumentId="2643TAO" major="2" minor="0" mukodesiMod="NORMAL" name="2643TAO" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a kisvállalati adó hatálya alól kikerült, 2026-ban a társasági adó alanyává vált adózó társasági-adó előlegéről" webName="2643TAO" webOnell="false">
+    <Form id="2643TAO" name="2643TAO" webDefaultLength="4" webInfo="Bevallás a kisvállalati adó hatálya alól kikerült, 2026-ban a társasági adó alanyává vált adózó társasági-adó előlegéről" webName="2643TAO">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V1">
+                <Field id="0A0001C001A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG1_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001C003A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adozo_nev" webLength="12" wId="FG1_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120005.html" fgroupType="NORMAL" id="120005" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C004A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_nev" webLength="9" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C005A" label="Telefonszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_tel" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120003" name="Bevallás jellemzői" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG3_V1">
+                <Field id="0A0001D001A" label="KIVA adóalanyiság megszűnésének napja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="megszunesnap" webLength="4" wId="FG3_V1_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout label="Bevallási időszak" type="SUBTITLE" wId="FG3_ST2">
+                <Layout type="GROUP" wId="FG3_ST2_G1">
+                    <Layout type="INLINE" wId="FG3_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST2_G1_I1_IG1">
+                            <Field id="0A0001D002A" label="Kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevtol" webLength="3" wId="FG3_ST2_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST2_G1_I1_IG2">
+                            <Field id="0A0001D003A" label="Vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevig" webLength="3" wId="FG3_ST2_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="202#.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG3_V3">
+                <Field id="0A0001C002A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="4" wId="FG3_V3_F1" calculated="false" default="false" help="D_21371.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120010" name="(A) A társaságiadóelőleg-kötelezettség meghatározása" wId="FG4">
+            <Fid>0B0001C0001AA</Fid>
+            <Fid>0B0001C0002AA</Fid>
+            <Fid>0B0001C0003AA</Fid>
+            <Layout type="HORIZONTAL" wId="FG4_H1">
+                <Field id="0B0001C0001AA" label="01. A 2025. adóévre elszámolt összes/évesített bevétel [Tao. Tv. 26. § (13) a)-b)]" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A1" webLength="4" wId="FG4_H1_F1" calculated="false" default="false" help="D_35.html" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0B0001C0002AA" label="02. A 2026. adóévre elszámolt bevétel évesített összege [Tao. Tv. 26. § (13) b)]" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A2" webLength="4" wId="FG4_H2_F1" calculated="false" default="false" help="D_37.html" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H3">
+                <Field id="0B0001C0003AA" label="03. Az adóelőleg-kötelezettség összege (01. vagy 02. sor 0,25 százaléka)" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A3" webLength="4" wId="FG4_H3_F1" calculated="true" default="false" help="D_36.html" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120011" name="(B) A társaságiadóelőleg-kötelezettség összege az előlegfizetési hónapokra" wId="FG5">
+            <Fid>0B0001D0004AA</Fid>
+            <Fid>0B0001D0005AA</Fid>
+            <Fid>0B0001D0006AA</Fid>
+            <Fid>0B0001D0007AA</Fid>
+            <Fid>0B0001D0008AA</Fid>
+            <Fid>0B0001D0009AA</Fid>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout type="INLINE" wId="FG5_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG1">
+                        <Field id="0B0001D0004AA" label="2026. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A4" webLength="3" wId="FG5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG2">
+                        <Field id="0B0001D0005AA" label="2026. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A5" webLength="3" wId="FG5_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG3">
+                        <Field id="0B0001D0006AA" label="2026. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A6" webLength="3" wId="FG5_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG4">
+                        <Field id="0B0001D0007AA" label="2026. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A7" webLength="3" wId="FG5_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG5_G2">
+                <Layout type="INLINE" wId="FG5_G2_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG1">
+                        <Field id="0B0001D0008AA" label="2027. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A8" webLength="3" wId="FG5_G2_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG2">
+                        <Field id="0B0001D0009AA" label="2027. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A9" webLength="3" wId="FG5_G2_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem concLevel="KONYVELO" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="REJTETT" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+                <MenuItem concLevel="KONYVELO" id="120009" leaf="true" name="A KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120010</FieldGroupId>
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120009"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>18449</CalcId>
+            <CalcId>18447</CalcId>
+            <Msg>A KIVA- alanyiság megszűnését követő társaságiadó-.előleg bevallása menüpontot nem lehet megnyitni, ha az Azonosító adatok menüpont, Bevallás jellemzői mezőcsoport KIVA adóalanyiság megszűnésének napja rovat üres.    (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>78</CalcId>
+            <Msg>[Nyomtatvány] Kikapcsolt állapotban van a Számított mezők kezelése funkció! A program helyes működéséhez kérjük, hogy kapcsolja be a Beállítások ablakban a Számított mezők kezelése funkciót és válassza ki a Számított mezők újraszámítása (Ctrl+S) menüpontot is az Adatok menüből.  (Hibakód=&lt;1050768/R021&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>7</CalcId>
+            <CalcId>5</CalcId>
+            <CalcId>6</CalcId>
+            <Msg>Az azonosító adatok menüpont Bevallás jellemzői mezőcsoportban a Bevallási időszak Kezdete és Vége rovatok kitöltése kötelező.  Kezdete rovat = "KIVA adóalanyiság megszűnésének napja" + 1 nap, a Vége rovat = 2027.06.30.!  (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>85</CalcId>
+            <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1050837/n018&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>23</CalcId>
+            <CalcId>24</CalcId>
+            <CalcId>25</CalcId>
+            <CalcId>26</CalcId>
+            <CalcId>27</CalcId>
+            <CalcId>28</CalcId>
+            <Msg>[Nyomtatvány] Ha a 03. sor nullánál nagyobb összeggel kitöltött, akkor a 04-09. sorait ugyanazzal az összeggel kell feltölteni. A feltüntetett Bevallási időszak kezdő dátumától függően az első teljes naptári negyedévben esedékes előleg sora lehet az első kitöltött sor (a megelőző nem teljes naptári negyedév esedékes sora üresen marad). (Hibakód=&lt;1050908/R004&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>112</CalcId>
+            <CalcId>113</CalcId>
+            <CalcId>74</CalcId>
+            <Msg>A KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallás menüpont 03. sor rovata a 01. sor vagy a 02. sor rovatainak 0,25%-a. Az adatot ezer forintra kerekítve kell megadni.  (Hibakód=&lt;R001&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>102</CalcId>
+            <Msg>Nagyságrendi vizsgálat, ellenőrizze a kitöltés helyességét, ha A KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása menüpont 03. sor rovata 4 karakternél nagyobb! (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="warning">
+            <CalcId>110</CalcId>
+            <Msg>Kérjük, hogy az esetleges későbbi egyeztetések érdekében az Azonosító adatok menüpont Ügyintéző adatai mezőcsoport valamennyi rovatát szíveskedjen kitölteni. (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>Az adózó adószáma kötelezően kitöltendő! Ld. "Adózó adószáma" mező.    (Hibakód=&lt;1050767/M034&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>79</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1050790/a003&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>65</CalcId>
+            <Msg>Az Azonosító adatok menüpont Adózó adatai mezőcsoportban hibás az Adószám rovat. Az adószám kezdete csak 1, 2 vagy 3 lehet. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>69</CalcId>
+            <Msg>Az Azonosító adatok menüpont Bevallás jellemzői mezőcsoportban a Hibásnak minősített bevallás vonalkódja rovatot hibás, kérjük ellenőrizze. (Hibakód=&lt;M036&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="warning">
+            <CalcId>68</CalcId>
+            <Msg>Az Azonosító adatok menüpont Bevallás jellemzői mezőcsoportban a Hibásnak minősített bevallás vonalkódja rovatot csak akkor szabad kitöltenie, ha az adóhatóság a hibásan benyújtott 2643TAO bevallásáról értesítette. Javító bevallás esetén a teljes bevallást újra ki kell tölteni! (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>66</CalcId>
+            <Msg>Az adózó neve kötelezően kitöltendő!  (Hibakód=&lt;1050808/M033&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>57</CalcId>
+            <CalcId>56</CalcId>
+            <Msg>Az Azonosító adatok menüpont Ügyintéző adatai mezőcsoportban ha a Név és telefonszám rovatok közül az egyik kitöltött, akkor mindkettő rovatot ki kell töltleni.  (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>107</CalcId>
+            <CalcId>106</CalcId>
+            <Msg>A "KIVA adóalanyiság megszűnésének napja" rovat  kitöltése kötelező és 2025.12.31-2026.12.30. közötti időtartamba kell, hogy essen!  (Ha a KIVA adóalanyiság megszűnésének napja 2026.12.31., akkor nem ezt a bevallást kell benyújtani, hanem a következő adóévre rendszeresített nyomtatványt.) (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>18446</CalcId>
+            <CalcId>18445</CalcId>
+            <CalcId>103</CalcId>
+            <Msg>Ha az Azonosító adatok menüpont Bevallás jellemzői mezőcsoportjában a KIVA adóalanyiság megszűnésének napja rovat 2025.12.31, akkor a KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása menüpont 02. sor rovata csak üres lehet.  (Hibakód=&lt;R002&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>18443</CalcId>
+            <CalcId>18444</CalcId>
+            <CalcId>104</CalcId>
+            <Msg>Ha az Azonosító adatok menüpont Bevallás jellemzői mezőcsoportjában a KIVA adóalanyiság megszűnésének napja rovat 2026.évi dátumot tartalmaz, akkor a KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása menüpont 01. sor rovata csak üres lehet.  (Hibakód=&lt;R003&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>54</CalcId>
+            <CalcId>55</CalcId>
+            <Msg>Üres a bevallás! Ha az Azonosító adatok menüpont, Bevallás jellemzői mezőcsoport, KIVA adóalanyiság megszűnésének napja rovat értéke 2025.12.31, akkor a KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása menüpont 01. sor rovatába, ha a KIVA adóalanyiság megszűnésének napja rovat értéke 2026.01.01-2026.12.30. közötti, akkor a KIVA-alanyiság megszűnését követő társaságiadó-előleg bevallása menüpont 02. sor rovatába kérjük, írjon nullát.  (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>86</CalcId>
+            <Msg>Ha A társaságiadóelőleg-kötelezettség meghatározása mezőcsoport 01. sor rovata nulla, akkor a 02. sor és 3. sor rovata, valamint A társaságiadóelőleg-kötelezettség összege az előlegfizetési hónapokra mezőcsoport valamennyi rovata üres! Ha A társaságiadóelőleg-kötelezettség meghatározása mezőcsoport 02. sor rovata nulla, akkor a 01. sor és 3. sor rovata, valamint A társaságiadóelőleg-kötelezettség összege az előlegfizetési hónapokra mezőcsoport valamennyi rovata üres!   (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>77</CalcId>
+            <Msg>Ha a lap kitöltött, akkor az oldalszám is kitöltendő folyamatos számozással! Ld. "Lapszám" mező jobbra, fent.  (Hibakód=&lt;1050730/R020&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>30</CalcId>
+            <CalcId>31</CalcId>
+            <CalcId>32</CalcId>
+            <CalcId>33</CalcId>
+            <CalcId>34</CalcId>
+            <CalcId>29</CalcId>
+            <Msg>Ha a 03. sor nullánál nagyobb összeggel kitöltött, akkor a 04-09. sorait ugyanazzal az összeggel kell feltölteni. A feltüntetett Bevallási időszak kezdő dátumától függően az első teljes naptári negyedévben esedékes előleg sora lehet az első kitöltött sor (a megelőző nem teljes naptári negyedév esedékes sora üresen marad). (Hibakód=&lt;1050908/R004&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>18448</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1050910/w010&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120010</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+    </Form>
+</WebUIModel>

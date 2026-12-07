@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Nyomtatvanyinfo xmlns="https://soap.api.nav.gov.hu/external/webnyk/nyomtatvanyinfo/1.0" version="2.0.0">
+    <BoritekParameter>
+        <Kulcs>idoszaktol</Kulcs>
+        <Ertek>replace(let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120005),count(//Block_120001/FieldGroup_120002),count(//Block_120001/FieldGroup_120003))))), $iterator := if(exists(//Block_120001)) then //Block_120001 else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (let $round1 := string(( (if((boolean((if(empty(FieldGroup_120003/Field_0A0001D001A/text()) or string(FieldGroup_120003/Field_0A0001D001A/text()) = '') then () else (replace(FieldGroup_120003/Field_0A0001D001A/text(), '-', '')))))) then ( (let $s6 := normalize-space(string(replace(concat((if(empty(FieldGroup_120003/Field_0A0001D001A/text()) or string(FieldGroup_120003/Field_0A0001D001A/text()) = '') then () else (replace(FieldGroup_120003/Field_0A0001D001A/text(), '-', ''))), ''), '(\d{4})(\d{2})(\d{2})', '$1-$2-$3'))) return if ($s6 ne '' and $s6 castable as xs:date) then xs:integer(replace(string(xs:date($s6) + xs:dayTimeDuration(if(1 &lt; 0) then concat('-P', (1)*(-1), 'D') else concat('P', 1, 'D') )), '-', '')) else xs:integer(format-date(xs:date('1900-01-01'), '[Y0000][M00][D00]')))) else nil))) return if ($round1 castable as xs:decimal) then round(xs:decimal($round1)) else $round1 ) return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120003/Field_0A0001D001A/text(), if((boolean((if(empty(//Block_120001/FieldGroup_120003/Field_0A0001D001A/text()) or string(//Block_120001/FieldGroup_120003/Field_0A0001D001A/text()) = '') then () else (replace(//Block_120001/FieldGroup_120003/Field_0A0001D001A/text(), '-', '')))))) then (FieldGroup_120003/Field_0A0001D001A/text()) else (null) ) satisfies not(empty($x))))) then () else $raw))  return  map { 'path': if(FieldGroup_120003/Field_0A0001D002A) then fn:path(FieldGroup_120003/Field_0A0001D002A) else concat(fn:path(//Form_2643TAO), '/Block_120001/FieldGroup_120003/Field_0A0001D002A'), 'pageIndex': 0, 'value': (if ( not(empty($value)) and ($value castable as xs:double))then (let $dateval := format-number(xs:double($value), '00000000') return ( concat( substring($dateval, 1, 4), '-', substring($dateval, 5, 2), '-', substring($dateval, 7, 2) ) ))else ()) } ) return $result, '-', '')</Ertek>
+    </BoritekParameter>
+    <BoritekParameter>
+        <Kulcs>adoszam</Kulcs>
+        <Ertek>//Block_120001/FieldGroup_120002/Field_0A0001C001A</Ertek>
+    </BoritekParameter>
+    <BoritekParameter>
+        <Kulcs>elozmeny</Kulcs>
+        <Ertek>//Block_120001/FieldGroup_120003/Field_0A0001C002A</Ertek>
+    </BoritekParameter>
+    <Nyomtatvanyinformacio>
+        <Adozo>
+            <Nev>//Block_120001/FieldGroup_120002/Field_0A0001C003A</Nev>
+            <Adoszam>//Block_120001/FieldGroup_120002/Field_0A0001C001A</Adoszam>
+        </Adozo>
+    </Nyomtatvanyinformacio>
+    <CsatolmanyInformacio>serialize(array {/*:Doc_2643TAO/*[local-name() = ('Form_2643TAO')]/*[starts-with(local-name(), 'Attachment')]!map {"fileId":  string(fileId),"fileName":  string(fileName),"fileSize": xs:long(string(fileSize))}},map{"method":"json"} )</CsatolmanyInformacio>
+    <KrCimzett>NAV</KrCimzett>
+</Nyomtatvanyinfo>
